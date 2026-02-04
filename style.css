@@ -80,6 +80,12 @@ section {
     transition: all 0.8s ease;
 }
 
+.samp {
+    font-style: italic;
+    color: #f6ea0b;
+    
+}
+
 section.show {
     opacity: 1;
     transform: translateY(0);
